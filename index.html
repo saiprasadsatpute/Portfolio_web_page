@@ -1,179 +1,615 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
+
   <meta name="description" content="Portfolio of Saiprasad Satpute, a Computer Engineering student and aspiring software developer.">
   <meta name="theme-color" content="#ffffff">
+
   <title>Saiprasad Satpute | Aspiring Software Developer</title>
+
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
   <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Inter:wght@500;600;700;800&display=swap" rel="stylesheet">
+
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
   <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
+
 <main>
+
+  <!-- HOME SECTION -->
   <section id="home" class="section hero">
+
     <div class="container hero-grid">
+
       <div class="hero-text">
+
         <p class="eyebrow">HELLO, WORLD! I'M</p>
-        <h1>Saiprasad<br>Satpute<span class="accent">.</span></h1>
+
+        <h1>
+          Saiprasad<br>
+          Satpute<span class="accent">.</span>
+        </h1>
+
         <p class="role">Engineering Student</p>
+
         <p class="role-sub">Aspiring Software Developer</p>
-        <p class="lead">Computer Engineering student at Zeal College of Engineering and Research Centre, Pune. I enjoy learning programming, solving problems and building useful projects.</p>
+
+        <p class="lead">
+          Computer Engineering student at Zeal College of Engineering and Research Centre, Pune.
+          I enjoy learning programming, solving problems and building useful projects.
+        </p>
+
         <ul class="social">
-          <li><a href="mailto:saiprasadsatpute2007@gmail.com" aria-label="Email"><i class="fa-solid fa-envelope"></i></a></li>
-          <li><a href="https://github.com/saiprasadsatpute" aria-label="GitHub" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-github"></i></a></li>
-          <li><a href="https://www.linkedin.com/in/saiprasad-satpute-237023394/" aria-label="LinkedIn" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-linkedin-in"></i></a></li>
+
+          <li>
+            <a href="mailto:saiprasadsatpute2007@gmail.com" aria-label="Email">
+              <i class="fa-solid fa-envelope"></i>
+            </a>
+          </li>
+
+          <li>
+            <a href="https://github.com/saiprasadsatpute"
+               aria-label="GitHub"
+               target="_blank"
+               rel="noopener noreferrer">
+              <i class="fa-brands fa-github"></i>
+            </a>
+          </li>
+
+          <li>
+            <a href="https://www.linkedin.com/in/saiprasad-satpute-237023394/"
+               aria-label="LinkedIn"
+               target="_blank"
+               rel="noopener noreferrer">
+              <i class="fa-brands fa-linkedin-in"></i>
+            </a>
+          </li>
+
         </ul>
-        <a class="btn primary hero-cta" href="#projects">Explore my work <i class="fa-solid fa-arrow-down"></i></a>
+
+        <a class="btn primary hero-cta" href="#projects">
+          Explore my work
+          <i class="fa-solid fa-arrow-down"></i>
+        </a>
+
       </div>
+
+      <!-- PROFILE PHOTO -->
       <div class="hero-photo">
-        <img src="C:\Users\sai\OneDrive\Desktop\saiprasad portfilio\saiprasad-portfolio\profile.jpeg" alt="Portrait of Saiprasad Satpute" onerror="this.style.display='none';this.nextElementSibling.style.display='grid';">
-        <div class="avatar-placeholder" aria-label="Profile photo placeholder">SS</div>
-        <p class="photo-note"> </p>
-      </div>
-    </div>
-  </section>
 
-  <section id="about" class="section">
-    <div class="container narrow">
-      <p class="section-kicker">A LITTLE ABOUT ME</p>
-      <h2>About Me</h2>
-      <p>I am a second-year Computer Engineering student at Zeal College of Engineering and Research Centre, Pune, with a current CGPA of 8.0.</p>
-      <p>I am developing my programming foundation in C, C++, Python and Java, while also learning web technologies such as HTML and CSS. I am interested in data structures and algorithms, software development and creating practical solutions through code.</p>
-      <p>I believe in learning by doing, improving a little every day and turning ideas into working projects.</p>
-      <div class="about-facts">
-        <div><span class="fact-label">EDUCATION</span><strong>Computer Engineering</strong></div>
-        <div><span class="fact-label">CURRENT CGPA</span><strong>8.0 / 10</strong></div>
-        <div><span class="fact-label">CURRENT YEAR</span><strong>Second Year</strong></div>
-      </div>
-    </div>
-  </section>
+        <img
+          src="assets/profile.jpeg"
+          alt="Portrait of Saiprasad Satpute"
+          onerror="this.style.display='none';this.nextElementSibling.style.display='grid';"
+        >
 
-  <section id="skills" class="section soft-section">
-    <div class="container">
-      <p class="section-kicker">WHAT I WORK WITH</p>
-      <h2>Technical Skills</h2>
-      <p class="sub">Technologies and concepts I am learning and practising.</p>
-      <div class="filters" role="group" aria-label="Filter skills by category">
-        <button class="filter active" data-filter="all">All Skills</button>
-        <button class="filter" data-filter="programming">Programming</button>
-        <button class="filter" data-filter="web">Web Development</button>
-        <button class="filter" data-filter="fundamentals">CS Fundamentals</button>
-      </div>
-      <ul class="skill-list" id="skillList">
-        <li class="skill" data-cat="programming"><i class="fa-solid fa-c"></i>C</li>
-        <li class="skill" data-cat="programming"><i class="fa-solid fa-code"></i>C++</li>
-        <li class="skill" data-cat="programming"><i class="fa-brands fa-python"></i>Python</li>
-        <li class="skill" data-cat="programming"><i class="fa-brands fa-java"></i>Java</li>
-        <li class="skill" data-cat="web"><i class="fa-brands fa-html5"></i>HTML</li>
-        <li class="skill" data-cat="web"><i class="fa-brands fa-css3-alt"></i>CSS</li>
-        <li class="skill" data-cat="fundamentals"><i class="fa-solid fa-diagram-project"></i>Data Structures & Algorithms</li>
-      </ul>
-      <p class="count" id="skillCount" aria-live="polite"></p>
-    </div>
-  </section>
-
-  <section id="projects" class="section">
-    <div class="container">
-      <p class="section-kicker">SOME THINGS I'VE BUILT</p>
-      <h2>Projects</h2>
-      <p class="sub">A selection of my development work and learning projects.</p>
-      <div class="grid-3">
-        <article class="card project-card">
-          <span class="num">01 / FEATURED PROJECT</span>
-          <div class="project-icon"><i class="fa-solid fa-laptop-code"></i></div>
-          <h3>Coders Of Delhi</h3>
-          <p>A project listed in my GitHub portfolio. Explore the repository to see its source code, implementation details and technologies used.</p>
-          <ul class="tags"><li>Programming</li><li>GitHub Project</li></ul>
-          <div class="links">
-            <a class="btn" href="https://github.com/saiprasadsatpute" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-github"></i> View GitHub</a>
-          </div>
-        </article>
-        <article class="card project-card coming-soon">
-          <span class="num">02 / IN PROGRESS</span>
-          <div class="project-icon"><i class="fa-solid fa-code"></i></div>
-          <h3>More projects coming soon</h3>
-          <p>I am continuing to practise programming and build projects. This section will grow as I complete and publish more work.</p>
-          <ul class="tags"><li>Learning</li><li>Building</li></ul>
-        </article>
-      </div>
-      <p class="project-footnote">Have a look at my <a href="https://github.com/saiprasadsatpute" target="_blank" rel="noopener noreferrer">GitHub profile <i class="fa-solid fa-arrow-up-right-from-square"></i></a> for my latest repositories.</p>
-    </div>
-  </section>
-
-  <section id="education" class="section soft-section">
-    <div class="container narrow">
-      <p class="section-kicker">MY ACADEMIC BACKGROUND</p>
-      <h2>Education</h2>
-      <article class="card edu">
-        <div class="edu-head">
-          <h3>Computer Engineering</h3>
-          <span class="status">Currently pursuing</span>
+        <div class="avatar-placeholder" aria-label="Profile photo placeholder">
+          SS
         </div>
-        <p class="inst">Zeal College of Engineering and Research Centre, Pune</p>
-        <p>Second Year <span class="dot-separator">•</span> Current CGPA: 8.0</p>
-      </article>
+
+      </div>
+
     </div>
+
   </section>
 
-  <section id="journey" class="section">
-    <div class="container two-col">
-      <div>
-        <p class="section-kicker">A QUICK SNAPSHOT</p>
-        <h2>Profile</h2>
-        <article class="card">
-          <div class="doc"><i class="fa-regular fa-user"></i><div><h3>Saiprasad Satpute</h3><p class="mini">Engineering Student | Aspiring Software Developer</p></div></div>
-          <p>Second-year Computer Engineering student with an interest in programming, problem-solving and software development.</p>
-          <p class="mini muted">A downloadable resume can be added here whenever you are ready to create one.</p>
-          <a class="btn primary" href="mailto:saiprasadsatpute2007@gmail.com"><i class="fa-solid fa-paper-plane"></i> Contact me</a>
-        </article>
+
+  <!-- ABOUT SECTION -->
+  <section id="about" class="section">
+
+    <div class="container narrow">
+
+      <p class="section-kicker">A LITTLE ABOUT ME</p>
+
+      <h2>About Me</h2>
+
+      <p>
+        I am a second-year Computer Engineering student at Zeal College of Engineering and Research Centre, Pune, with a current CGPA of 8.0.
+      </p>
+
+      <p>
+        I am developing my programming foundation in C, C++, Python and Java, while also learning web technologies such as HTML and CSS. I am interested in data structures and algorithms, software development and creating practical solutions through code.
+      </p>
+
+      <p>
+        I believe in learning by doing, improving a little every day and turning ideas into working projects.
+      </p>
+
+      <div class="about-facts">
+
+        <div>
+          <span class="fact-label">EDUCATION</span>
+          <strong>Computer Engineering</strong>
+        </div>
+
+        <div>
+          <span class="fact-label">CURRENT CGPA</span>
+          <strong>8.0 / 10</strong>
+        </div>
+
+        <div>
+          <span class="fact-label">CURRENT YEAR</span>
+          <strong>Second Year</strong>
+        </div>
+
       </div>
-      <div>
-        <h2>My Learning Journey</h2>
-        <ol class="timeline">
-          <li class="tl-item"><span class="year">Present</span><h3>Computer Engineering</h3><p>Currently pursuing the second year at Zeal College of Engineering and Research Centre, Pune.</p></li>
-          <li class="tl-item"><span class="year">Learning</span><h3>Programming Fundamentals</h3><p>Building skills in C, C++, Python and Java through regular practice.</p></li>
-          <li class="tl-item"><span class="year">Learning</span><h3>Web Development & DSA</h3><p>Exploring HTML, CSS, data structures and algorithms to strengthen software development fundamentals.</p></li>
-          <li class="tl-item"><span class="year">Project</span><h3>Coders Of Delhi</h3><p>Sharing project work and code through GitHub.</p></li>
-        </ol>
-      </div>
+
     </div>
+
   </section>
 
-  <section id="contact" class="section soft-section">
+
+  <!-- SKILLS SECTION -->
+  <section id="skills" class="section soft-section">
+
     <div class="container">
-      <p class="section-kicker">LET'S CONNECT</p>
-      <h2>Get In Touch</h2>
-      <p class="sub">I am open to connecting with fellow learners, developers and people interested in technology, projects and collaboration.</p>
-      <div class="grid-2">
-        <a class="card contact" href="mailto:saiprasadsatpute2007@gmail.com"><i class="fa-solid fa-envelope"></i><div><h3>Email</h3><p>saiprasadsatpute2007@gmail.com</p></div></a>
-        <a class="card contact" href="https://github.com/saiprasadsatpute" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-github"></i><div><h3>GitHub</h3><p>github.com/saiprasadsatpute</p></div></a>
-        <a class="card contact" href="https://www.linkedin.com/in/saiprasad-satpute-237023394/" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-linkedin-in"></i><div><h3>LinkedIn</h3><p>saiprasad-satpute</p></div></a>
-        <div class="card contact"><i class="fa-solid fa-graduation-cap"></i><div><h3>College</h3><p>Zeal College of Engineering and Research Centre, Pune</p></div></div>
+
+      <p class="section-kicker">WHAT I WORK WITH</p>
+
+      <h2>Technical Skills</h2>
+
+      <p class="sub">
+        Technologies and concepts I am learning and practising.
+      </p>
+
+      <div class="filters" role="group" aria-label="Filter skills by category">
+
+        <button class="filter active" data-filter="all">
+          All Skills
+        </button>
+
+        <button class="filter" data-filter="programming">
+          Programming
+        </button>
+
+        <button class="filter" data-filter="web">
+          Web Development
+        </button>
+
+        <button class="filter" data-filter="fundamentals">
+          CS Fundamentals
+        </button>
+
       </div>
+
+      <ul class="skill-list" id="skillList">
+
+        <li class="skill" data-cat="programming">
+          <i class="fa-solid fa-c"></i>C
+        </li>
+
+        <li class="skill" data-cat="programming">
+          <i class="fa-solid fa-code"></i>C++
+        </li>
+
+        <li class="skill" data-cat="programming">
+          <i class="fa-brands fa-python"></i>Python
+        </li>
+
+        <li class="skill" data-cat="programming">
+          <i class="fa-brands fa-java"></i>Java
+        </li>
+
+        <li class="skill" data-cat="web">
+          <i class="fa-brands fa-html5"></i>HTML
+        </li>
+
+        <li class="skill" data-cat="web">
+          <i class="fa-brands fa-css3-alt"></i>CSS
+        </li>
+
+        <li class="skill" data-cat="fundamentals">
+          <i class="fa-solid fa-diagram-project"></i>Data Structures & Algorithms
+        </li>
+
+      </ul>
+
+      <p class="count" id="skillCount" aria-live="polite"></p>
+
     </div>
+
   </section>
+
+
+  <!-- PROJECTS SECTION -->
+  <section id="projects" class="section">
+
+    <div class="container">
+
+      <p class="section-kicker">SOME THINGS I'VE BUILT</p>
+
+      <h2>Projects</h2>
+
+      <p class="sub">
+        A selection of my development work and learning projects.
+      </p>
+
+      <div class="grid-3">
+
+        <article class="card project-card">
+
+          <span class="num">01 / FEATURED PROJECT</span>
+
+          <div class="project-icon">
+            <i class="fa-solid fa-laptop-code"></i>
+          </div>
+
+          <h3>Coders Of Delhi</h3>
+
+          <p>
+            A project listed in my GitHub portfolio. Explore the repository to see its source code, implementation details and technologies used.
+          </p>
+
+          <ul class="tags">
+            <li>Programming</li>
+            <li>GitHub Project</li>
+          </ul>
+
+          <div class="links">
+
+            <a class="btn"
+               href="https://github.com/saiprasadsatpute"
+               target="_blank"
+               rel="noopener noreferrer">
+
+              <i class="fa-brands fa-github"></i>
+              View GitHub
+
+            </a>
+
+          </div>
+
+        </article>
+
+
+        <article class="card project-card coming-soon">
+
+          <span class="num">02 / IN PROGRESS</span>
+
+          <div class="project-icon">
+            <i class="fa-solid fa-code"></i>
+          </div>
+
+          <h3>More projects coming soon</h3>
+
+          <p>
+            I am continuing to practise programming and build projects. This section will grow as I complete and publish more work.
+          </p>
+
+          <ul class="tags">
+            <li>Learning</li>
+            <li>Building</li>
+          </ul>
+
+        </article>
+
+      </div>
+
+      <p class="project-footnote">
+        Have a look at my
+        <a href="https://github.com/saiprasadsatpute"
+           target="_blank"
+           rel="noopener noreferrer">
+
+          GitHub profile
+          <i class="fa-solid fa-arrow-up-right-from-square"></i>
+
+        </a>
+        for my latest repositories.
+      </p>
+
+    </div>
+
+  </section>
+
+
+  <!-- EDUCATION SECTION -->
+  <section id="education" class="section soft-section">
+
+    <div class="container narrow">
+
+      <p class="section-kicker">MY ACADEMIC BACKGROUND</p>
+
+      <h2>Education</h2>
+
+      <article class="card edu">
+
+        <div class="edu-head">
+
+          <h3>Computer Engineering</h3>
+
+          <span class="status">Currently pursuing</span>
+
+        </div>
+
+        <p class="inst">
+          Zeal College of Engineering and Research Centre, Pune
+        </p>
+
+        <p>
+          Second Year
+          <span class="dot-separator">•</span>
+          Current CGPA: 8.0
+        </p>
+
+      </article>
+
+    </div>
+
+  </section>
+
+
+  <!-- PROFILE AND JOURNEY SECTION -->
+  <section id="journey" class="section">
+
+    <div class="container two-col">
+
+      <div>
+
+        <p class="section-kicker">A QUICK SNAPSHOT</p>
+
+        <h2>Profile</h2>
+
+        <article class="card">
+
+          <div class="doc">
+
+            <i class="fa-regular fa-user"></i>
+
+            <div>
+
+              <h3>Saiprasad Satpute</h3>
+
+              <p class="mini">
+                Engineering Student | Aspiring Software Developer
+              </p>
+
+            </div>
+
+          </div>
+
+          <p>
+            Second-year Computer Engineering student with an interest in programming, problem-solving and software development.
+          </p>
+
+          <p class="mini muted">
+            A downloadable resume can be added here whenever you are ready to create one.
+          </p>
+
+          <a class="btn primary"
+             href="mailto:saiprasadsatpute2007@gmail.com">
+
+            <i class="fa-solid fa-paper-plane"></i>
+            Contact me
+
+          </a>
+
+        </article>
+
+      </div>
+
+
+      <div>
+
+        <h2>My Learning Journey</h2>
+
+        <ol class="timeline">
+
+          <li class="tl-item">
+
+            <span class="year">Present</span>
+
+            <h3>Computer Engineering</h3>
+
+            <p>
+              Currently pursuing the second year at Zeal College of Engineering and Research Centre, Pune.
+            </p>
+
+          </li>
+
+          <li class="tl-item">
+
+            <span class="year">Learning</span>
+
+            <h3>Programming Fundamentals</h3>
+
+            <p>
+              Building skills in C, C++, Python and Java through regular practice.
+            </p>
+
+          </li>
+
+          <li class="tl-item">
+
+            <span class="year">Learning</span>
+
+            <h3>Web Development & DSA</h3>
+
+            <p>
+              Exploring HTML, CSS, data structures and algorithms to strengthen software development fundamentals.
+            </p>
+
+          </li>
+
+          <li class="tl-item">
+
+            <span class="year">Project</span>
+
+            <h3>Coders Of Delhi</h3>
+
+            <p>
+              Sharing project work and code through GitHub.
+            </p>
+
+          </li>
+
+        </ol>
+
+      </div>
+
+    </div>
+
+  </section>
+
+
+  <!-- CONTACT SECTION -->
+  <section id="contact" class="section soft-section">
+
+    <div class="container">
+
+      <p class="section-kicker">LET'S CONNECT</p>
+
+      <h2>Get In Touch</h2>
+
+      <p class="sub">
+        I am open to connecting with fellow learners, developers and people interested in technology, projects and collaboration.
+      </p>
+
+      <div class="grid-2">
+
+        <a class="card contact"
+           href="mailto:saiprasadsatpute2007@gmail.com">
+
+          <i class="fa-solid fa-envelope"></i>
+
+          <div>
+            <h3>Email</h3>
+            <p>saiprasadsatpute2007@gmail.com</p>
+          </div>
+
+        </a>
+
+
+        <a class="card contact"
+           href="https://github.com/saiprasadsatpute"
+           target="_blank"
+           rel="noopener noreferrer">
+
+          <i class="fa-brands fa-github"></i>
+
+          <div>
+            <h3>GitHub</h3>
+            <p>github.com/saiprasadsatpute</p>
+          </div>
+
+        </a>
+
+
+        <a class="card contact"
+           href="https://www.linkedin.com/in/saiprasad-satpute-237023394/"
+           target="_blank"
+           rel="noopener noreferrer">
+
+          <i class="fa-brands fa-linkedin-in"></i>
+
+          <div>
+            <h3>LinkedIn</h3>
+            <p>saiprasad-satpute</p>
+          </div>
+
+        </a>
+
+
+        <div class="card contact">
+
+          <i class="fa-solid fa-graduation-cap"></i>
+
+          <div>
+            <h3>College</h3>
+            <p>Zeal College of Engineering and Research Centre, Pune</p>
+          </div>
+
+        </div>
+
+      </div>
+
+    </div>
+
+  </section>
+
 </main>
 
-<footer class="footer"><p>Designed &amp; built by Saiprasad Satpute © <span id="year"></span></p><a href="#home">Back to top ↑</a></footer>
 
+<!-- FOOTER -->
+<footer class="footer">
+
+  <p>
+    Designed &amp; built by Saiprasad Satpute ©
+    <span id="year"></span>
+  </p>
+
+  <a href="#home">Back to top ↑</a>
+
+</footer>
+
+
+<!-- MORE MENU -->
 <div class="sheet" id="sheet" hidden>
+
   <a href="#journey">Profile &amp; Journey</a>
+
   <a href="#contact">Contact</a>
+
   <a href="#home">Back to top</a>
+
 </div>
+
+
+<!-- BOTTOM NAVIGATION -->
 <nav class="bottom-nav" aria-label="Main navigation">
-  <a href="#home" class="nav-item active" data-target="home"><i class="fa-solid fa-house"></i><span>Home</span></a>
-  <a href="#about" class="nav-item" data-target="about"><i class="fa-regular fa-user"></i><span>About</span></a>
-  <a href="#skills" class="nav-item" data-target="skills"><i class="fa-solid fa-code"></i><span>Skills</span></a>
-  <a href="#projects" class="nav-item" data-target="projects"><i class="fa-solid fa-folder-open"></i><span>Projects</span></a>
-  <a href="#education" class="nav-item" data-target="education"><i class="fa-solid fa-graduation-cap"></i><span>Education</span></a>
-  <a href="#contact" class="nav-item" data-target="contact"><i class="fa-regular fa-envelope"></i><span>Contact</span></a>
-  <button class="nav-item" id="menuBtn" aria-expanded="false" aria-controls="sheet"><i class="fa-solid fa-bars"></i><span>More</span></button>
+
+  <a href="#home" class="nav-item active" data-target="home">
+    <i class="fa-solid fa-house"></i>
+    <span>Home</span>
+  </a>
+
+  <a href="#about" class="nav-item" data-target="about">
+    <i class="fa-regular fa-user"></i>
+    <span>About</span>
+  </a>
+
+  <a href="#skills" class="nav-item" data-target="skills">
+    <i class="fa-solid fa-code"></i>
+    <span>Skills</span>
+  </a>
+
+  <a href="#projects" class="nav-item" data-target="projects">
+    <i class="fa-solid fa-folder-open"></i>
+    <span>Projects</span>
+  </a>
+
+  <a href="#education" class="nav-item" data-target="education">
+    <i class="fa-solid fa-graduation-cap"></i>
+    <span>Education</span>
+  </a>
+
+  <a href="#contact" class="nav-item" data-target="contact">
+    <i class="fa-regular fa-envelope"></i>
+    <span>Contact</span>
+  </a>
+
+  <button class="nav-item"
+          id="menuBtn"
+          aria-expanded="false"
+          aria-controls="sheet">
+
+    <i class="fa-solid fa-bars"></i>
+    <span>More</span>
+
+  </button>
+
 </nav>
+
+
 <script src="script.js"></script>
+
 </body>
 </html>
